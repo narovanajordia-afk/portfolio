@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jordia — Développeur Web</title>
+  <meta name="description"
+    content="Portfolio de Jordia, développeur web à Madagascar : HTML, CSS, JavaScript, PHP et SQL." />
+  <meta name="theme-color" content="#0c0e1d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style2.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="#accueil" class="logo">Jordia<span class="logo-dot">.</span></a>
+
+      <!--   la case cachée est cochée/décochée par le label (voir style.css) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="burger" aria-label="Ouvrir ou fermer le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link">Accueil</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#competences" class="nav-link">Compétences</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#parcours" class="nav-link">Parcours</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+
+          <p class="badge hero-anim" style="--d:0.05s">
+            <span class="badge-dot"></span> Disponible pour projets
+          </p>
+
+          <h1 class="hero-title hero-anim" style="--d:0.15s">
+            Bonjour, je suis <span class="gradient-text">RANDRIAMBELOJAONA Narovana Jordia</span>
+          </h1>
+
+          <h2 class="hero-job hero-anim" style="--d:0.25s">Développeur Web</h2>
+
+          <p class="hero-desc hero-anim" style="--d:0.35s">
+            Je crée des sites et des applications web simples, clairs et responsives
+            avec HTML, CSS, JavaScript, PHP et SQL. Je suis en pleine progression
+            et j'apprends à chaque nouveau projet.
+          </p>
+
+          <div class="hero-buttons hero-anim" style="--d:0.45s">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          </div>
+
+          <div class="hero-socials hero-anim" style="--d:0.55s">
+            <a href="https://github.com/narovanajordia-afk" target="_blank" rel="noopener"
+              aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/jordia-narovana-a48a393a4" target="_blank" rel="noopener"
+              aria-label="LinkedIn">LinkedIn</a>
+            <a href="mailto:narovanajordia@gmail.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--d:0.3s">
+          <div class="avatar-wrap">
+            <div class="avatar-ring"></div>
+
+            <div class="avatar" role="img" aria-label="Photo de profil de Jordia">
+              <img src="image.png" alt="" class="avatar-img" />
+              <span class="avatar-fallback">J</span>
+            </div>
+
+            <span class="chip chip-1">HTML5</span>
+            <span class="chip chip-2">CSS3</span>
+            <span class="chip chip-3">JavaScript</span>
+            <span class="chip chip-4">PHP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Qui suis-je ?</h2>
+          <p class="section-sub">Quelques mots pour mieux me connaître.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-photo reveal">
+            <div class="about-photo-frame" role="img" aria-label="Portrait de Jordia">
+              <img src="image.png" alt="" class="avatar-img" />
+              <span class="avatar-fallback">J</span>
+            </div>
+          </div>
+
+          <div class="about-text reveal" style="--d:0.1s">
+            <h3>Développeur junior, curieux et motivé</h3>
+
+            <p>
+              J'ai commencé le développement web avec HTML, CSS et JavaScript, puis
+              j'ai découvert PHP et les bases de données SQL pour créer des
+              applications plus complètes. J'étudie à l'ISPM et je construis mes
+              propres outils web en parallèle.
+            </p>
+
+            <p>
+              Mon objectif : devenir un développeur web complet, réaliser des
+              projets pour de vrais clients et continuer à apprendre (Java, Python,
+              Git, bonnes pratiques).
+            </p>
+
+            <ul class="info-list">
+              <li><strong>Nom :</strong>RANDRIAMBELOJAONA Narovana Jordia</li>
+              <li><strong>Localisation :</strong> Madagascar</li>
+              <li><strong>Langue de travail :</strong> Français</li>
+              <li><strong>Disponibilité :</strong> 7/7j ; 24/24h</li>
+            </ul>
+
+            <div class="about-buttons">
+              <a href="CV JORDIA.pdf" class="btn btn-primary" download>Télécharger mon CV</a>
+              <a href="#competences" class="btn btn-ghost">Mes compétences</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="competences">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Mes compétences</h2>
+          <p class="section-sub">Les technologies que j'utilise, avec un niveau honnête.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <span class="icon-box">🌐</span>
+              <h3>HTML5</h3>
+            </div>
+            <p>Structure des pages, balises sémantiques, formulaires.</p>
+            <div class="skill-meta"><span class="skill-label">Bon niveau</span><span class="skill-percent">75%</span>
+            </div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:75%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" style="--d:0.05s">
+            <div class="skill-top">
+              <span class="icon-box">🎨</span>
+              <h3>CSS3</h3>
+            </div>
+            <p>Mise en page avec Flexbox et Grid, animations, responsive.</p>
+            <div class="skill-meta"><span class="skill-label">Bon niveau</span><span class="skill-percent">60%</span>
+            </div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:60%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" style="--d:0.1s">
+            <div class="skill-top">
+              <span class="icon-box">⚡</span>
+              <h3>JavaScript</h3>
+            </div>
+            <p>Interactions, manipulation du DOM, validation de formulaires.</p>
+            <div class="skill-meta"><span class="skill-label">En progression</span><span
+                class="skill-percent">40%</span></div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:40%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <span class="icon-box">🐘</span>
+              <h3>PHP</h3>
+            </div>
+            <p>Bases du langage, formulaires, connexion à une base de données.</p>
+            <div class="skill-meta"><span class="skill-label">En progression</span><span
+                class="skill-percent">45%</span></div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:45%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" style="--d:0.05s">
+            <div class="skill-top">
+              <span class="icon-box">🗄️</span>
+              <h3>SQL</h3>
+            </div>
+            <p>Création de tables, requêtes SELECT, modélisation MCD/MLD/MPD.</p>
+            <div class="skill-meta"><span class="skill-label">Intermédiaire</span><span class="skill-percent">55%</span>
+            </div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:55%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" style="--d:0.1s">
+            <div class="skill-top">
+              <span class="icon-box">🔀</span>
+              <h3>Git &amp; GitHub</h3>
+            </div>
+            <p>Versionner son code et publier un site sur GitHub Pages.</p>
+            <div class="skill-meta"><span class="skill-label">En progression</span><span
+                class="skill-percent">40%</span></div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:40%"></div>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <span class="icon-box">📱</span>
+              <h3>Responsive Design</h3>
+            </div>
+            <p>Sites adaptés aux téléphones, tablettes et ordinateurs.</p>
+            <div class="skill-meta"><span class="skill-label">Bon niveau</span><span class="skill-percent">60%</span>
+            </div>
+            <div class="bar">
+              <div class="bar-fill" style="--level:60%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projets">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Mes projets</h2>
+          <p class="section-sub">Une sélection de réalisations.</p>
+        </div>
+
+        <!--  chaque bouton est un radio caché ; le CSS (:has + :checked) masque les autres cartes -->
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <input type="radio" name="filtre" id="f-all" checked />
+          <label for="f-all" class="filter-btn">Tous</label>
+          <input type="radio" name="filtre" id="f-web" />
+          <label for="f-web" class="filter-btn">Sites web</label>
+          <input type="radio" name="filtre" id="f-app" />
+          <label for="f-app" class="filter-btn">Applications</label>
+          <input type="radio" name="filtre" id="f-autre" />
+          <label for="f-autre" class="filter-btn">Autres projets</label>
+        </div>
+
+        <div class="projects-grid">
+
+
+
+          <article class="card project-card" data-category="app">
+            <div class="project-thumb" style="--c1:#3d8bff; --c2:#22d3ee"><span>📓</span></div>
+            <div class="project-body">
+              <h3>University Notes Hub</h3>
+              <p>Cahier universitaire numérique : comptes, matières, notes, photos et PDF.</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://comforting-hamster-fa8d81.netlify.app/" class="btn btn-primary btn-sm">Voir le
+                  projet</a>
+                <a href="https://comforting-hamster-fa8d81.netlify.app/" class="btn btn-ghost btn-sm">Code source</a>
+              </div>
+            </div>
+          </article>
+
+    </section>
+
+    <section class="section section-alt" id="parcours">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Mon parcours</h2>
+          <p class="section-sub">Scolarité, formations et étapes d'apprentissage.</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date"> Aujourd'hui</span>
+              <h3>Projets personnels et freelance</h3>
+              <p class="timeline-place">Indépendant</p>
+              <p>Création d'outils et de sites web : guide d'orientation, journal de trading, cahier universitaire
+                numérique.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date">2025 — Aujourd'hui</span>
+              <h3>Études supérieures</h3>
+              <p class="timeline-place">ISPM, Madagascar</p>
+              <p>Formation en informatique et mathématiques : bases de données, programmation, algorithmique.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date">2026 - Aujourd'hui</span>
+              <h3>Apprentissage de PHP et SQL</h3>
+              <p class="timeline-place">Autoformation et cours</p>
+              <p>Premières applications avec base de données MySQL, formulaires et comptes utilisateurs.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card timeline-card">
+              <span class="timeline-date">2025</span>
+              <h3>Découverte du développement web</h3>
+              <p class="timeline-place">Autoformation</p>
+              <p>Premiers sites en HTML, CSS et JavaScript.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Ce que je peux faire pour vous</h2>
+          <p class="section-sub">Des services clairs, du brief à la mise en ligne.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <span class="icon-box">🌐</span>
+            <h3>Création de sites web</h3>
+            <p>Sites vitrines simples et rapides, adaptés à votre activité.</p>
+          </article>
+
+          <article class="card service-card reveal" style="--d:0.05s">
+            <span class="icon-box">💼</span>
+            <h3>Création de portfolios</h3>
+            <p>Un portfolio personnel pour présenter votre travail et vos projets.</p>
+          </article>
+
+          <article class="card service-card reveal" style="--d:0.1s">
+            <span class="icon-box">🧩</span>
+            <h3>Intégration HTML/CSS</h3>
+            <p>Transformation de vos maquettes en pages web fidèles.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="icon-box">📱</span>
+            <h3>Interfaces responsive</h3>
+            <p>Un affichage soigné sur téléphone, tablette et ordinateur.</p>
+          </article>
+
+          <article class="card service-card reveal" style="--d:0.05s">
+            <span class="icon-box">🛠️</span>
+            <h3>Maintenance de sites</h3>
+            <p>Corrections, mises à jour et petites évolutions de votre site existant.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <h2 class="section-title">Travaillons ensemble</h2>
+          <p class="section-sub">Un projet ou une question ? Écrivez-moi.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal">
+            <div class="card contact-card">
+              <span class="icon-box">📧</span>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:narovanajordia@gmail.com">narovanajordia@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="card contact-card">
+              <span class="icon-box">📍</span>
+              <div>
+                <h3>Localisation</h3>
+                <p>Madagascar</p>
+              </div>
+            </div>
+
+            <div class="card contact-card">
+              <span class="icon-box">💻</span>
+              <div>
+                <h3>GitHub</h3>
+                <a href="https://github.com/narovanajordia-afk" target="_blank" rel="noopener">narovanajordia-afk</a>
+              </div>
+            </div>
+
+            <div class="card contact-card">
+              <span class="icon-box">🔗</span>
+              <div>
+                <h3>Réseaux sociaux</h3>
+                <p class="social-links">
+                  <a href="https://www.linkedin.com/in/jordia-narovana-a48a393a4" target="_blank"
+                    rel="noopener">LinkedIn</a>
+                  <a href="https://wa.me/261389389261" target="_blank" rel="noopener">Whatsapp</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" action="mailto:votre.email@exemple.com" method="post"
+            enctype="text/plain">
+
+            <div class="field">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email"
+                required />
+            </div>
+
+            <div class="field">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" placeholder="Objet de votre message" required />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#accueil" class="logo">Jordia<span class="logo-dot">.</span></a>
+        <p>Développeur Web à Madagascar.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Navigation du pied de page">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://github.com/narovanajordia-afk" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jordia-narovana-a48a393a4" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/261389389261" target="_blank" rel="noopener">Whatsapp</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Jordia — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#accueil" aria-label="Retour en haut de la page">↑</a>
+</body>
+
+</html>
